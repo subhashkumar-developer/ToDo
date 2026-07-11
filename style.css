@@ -1,0 +1,55 @@
+body{
+    background-color: aqua;
+    font-family:'poppins', sans-serif;
+}
+
+.container{
+    width: 330px;
+    padding: 33px;
+    text-align: center;
+    background-color: rgba(254, 254, 255, 0.649);
+    /* margin: auto; */
+    margin-left: 33%;
+    margin-top: 33px;
+    border-radius: 5px;
+}
+.inputs{
+    display: flex;
+    justify-content: center;
+}
+
+.input{
+    width: 270px;
+    padding: 8px;
+    /* border: 2px solid rgb(79, 88, 79); */
+    outline: none;
+    border: none
+    
+}
+
+.button{
+    width: 60px;
+    height: 42px;
+    background-color: wheat;
+    border-radius: 2px;
+    font-size: 19px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.text ul{
+    padding: 10px;
+    position: relative;
+    background-color: rgb(85, 79, 71);
+    color: white;
+    font-size: 19px;
+    text-align: left;
+    border: none;
+    border-radius: 5px;
+    
+}
+.text ul i{
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+}
